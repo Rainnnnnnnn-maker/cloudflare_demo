@@ -1,50 +1,50 @@
 # cloudflare_demo
 
-Cloudflare Workers 上で動作する、Hono を使ったシンプルな TypeScript API デモです。
+A simple TypeScript API demo built with Hono and running on Cloudflare Workers.
 
-## 概要
+## Overview
 
-このプロジェクトは、Cloudflare Workers と Hono を使った最小構成の API サンプルです。ローカル開発からデプロイまでを素早く試せるように構成されています。
+This project is a minimal API sample using Cloudflare Workers and Hono. It is designed to help you quickly try local development and deployment with a lightweight setup.
 
-## 使用技術
+## Tech Stack
 
 - Cloudflare Workers
 - Hono
 - TypeScript
 - Wrangler
 
-## 主なエンドポイント
+## Main Endpoints
 
 - `GET /`  
-  テキストレスポンスを返します。
+  Returns a plain text response.
 
 - `GET /api/hello`  
-  JSON 形式でメッセージを返します。
+  Returns a JSON message.
 
 - `GET /api/users/:id`  
-  パスパラメータ `id` を受け取り、ユーザー情報のサンプル JSON を返します。
+  Accepts the path parameter `id` and returns sample user information in JSON format.
 
-## セットアップ
+## Setup
 
-### 1. 依存関係をインストール
+### 1. Install dependencies
 
 ```bash
 npm install
 ```
 
-### 2. ローカル開発を開始
+### 2. Start local development
 
 ```bash
 npm run dev
 ```
 
-### 3. デプロイ
+### 3. Deploy
 
 ```bash
 npm run deploy
 ```
 
-## プロジェクト構成
+## Project Structure
 
 ```text
 .
@@ -55,11 +55,11 @@ npm run deploy
 └── wrangler.toml
 ```
 
-## 補足
+## Notes
 
-- エントリーポイントは `src/index.ts` です。
-- Cloudflare Workers の設定は `wrangler.toml` に記述されています。
+- The entry point is `src/index.ts`.
+- Cloudflare Workers configuration is defined in `wrangler.toml`.
 
-## ライセンス
+## License
 
-ライセンスは未設定です。必要に応じて追記してください。
+No license has been specified yet. Add one if needed.
